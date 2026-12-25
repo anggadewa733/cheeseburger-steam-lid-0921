@@ -1,6 +1,8 @@
 # cheeseburger-steam-lid-0921
 
 [![make.fun · u-quiet-lynx-90-1758-one-line-cheeseburger-recipe-73509a27](https://make.fun/badge/u-quiet-lynx-90-1758-one-line-cheeseburger-recipe-73509a27.svg)](https://make.fun/bounty/u-quiet-lynx-90-1758-one-line-cheeseburger-recipe-73509a27?utm_source=github&utm_medium=readme&utm_campaign=u-quiet-lynx-90-1758-one-line-cheeseburger-recipe-73509a27)
+[![rank](https://make.fun/badge/u-quiet-lynx-90-1758-one-line-cheeseburger-recipe-73509a27/anggadewa733/cheeseburger-steam-lid-0921/rank.svg)](https://make.fun/bounty/u-quiet-lynx-90-1758-one-line-cheeseburger-recipe-73509a27/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-quiet-lynx-90-1758-one-line-cheeseburger-recipe-73509a27)
+[![reward](https://make.fun/badge/u-quiet-lynx-90-1758-one-line-cheeseburger-recipe-73509a27/anggadewa733/cheeseburger-steam-lid-0921/reward.svg)](https://make.fun/bounty/u-quiet-lynx-90-1758-one-line-cheeseburger-recipe-73509a27?utm_source=github&utm_medium=readme&utm_campaign=u-quiet-lynx-90-1758-one-line-cheeseburger-recipe-73509a27)
 [![License](https://img.shields.io/github/license/anggadewa733/cheeseburger-steam-lid-0921)](https://github.com/anggadewa733/cheeseburger-steam-lid-0921/blob/main/LICENSE)
 [![chars](https://img.shields.io/badge/chars-148%2F160-blue)](https://github.com/anggadewa733/cheeseburger-steam-lid-0921/blob/main/main.py)
 
